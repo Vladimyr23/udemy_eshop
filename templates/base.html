@@ -28,6 +28,16 @@
 <!-- custom javascript -->
 <script src="{% static 'js/script.js' %}" type="text/javascript"></script>
 
+<!-- PayPal Script (!!!link copied from udemy course!!!)-->
+<!-- Replace the "test" client-id value with your client-id -->
+<script src="https://www.paypal.com/sdk/js?client-id=ASIU4gY6HdHYMLJCMfFlTBWbNzvE0MYXwzWugI_e_is25r9jz4YRyf-E-I7H6-K_U_IW-sTL_OrjBZPG&currency=GBP"></script>
+<script>
+    // Save CSRF token in local storage
+    document.addEventListener('DOMContentLoaded', function() {
+        var csrftoken = "{{ csrf_token }}";
+        localStorage.setItem('csrftoken', csrftoken);
+    });
+</script>
 <script type="text/javascript">
 /// some script
 
