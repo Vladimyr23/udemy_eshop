@@ -149,3 +149,7 @@ EMAIL_PORT = 587
 EMAIL_HOST_USER = 'vladimyr.yes@gmail.com'
 EMAIL_HOST_PASSWORD = 'etbb mrwp cgcz xvgc'
 EMAIL_USE_TLS = True
+
+# Allow popups
+SECURE_CROSS_ORIGIN_OPENER_POLICY='same-origin-allow-popups'
+
