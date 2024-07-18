@@ -1,6 +1,6 @@
 from django import forms
 #from django.forms import ModelForm
-from .models import Account
+from .models import Account, UserProfile
 #from django.contrib.auth.forms import UserCreationForm
 
 class RegistrationForm(forms.ModelForm):
@@ -32,3 +32,25 @@ class RegistrationForm(forms.ModelForm):
          raise forms.ValidationError(
             "Password does not match!"
          )
+      
+class UserForm(forms.ModelForm):
+   class Meta:
+      model = Account
+      fields = ('first_name', 'last_name', 'phone_number')
+
+   def __init__(self, *args, **kwargs):
+      super(UserForm, self).__init__(*args, **kwargs)
+      for field in self.fields:
+         self.fields[field].widget.attrs['class'] = 'form-control'
+
+
+class UserProfileForm(forms.ModelForm):
+   profile_picture = forms.ImageField(widget=forms.FileInput(attrs={'class': 'btn btn-info'}), required=False)
+   class Meta:
+      model = UserProfile
+      fields = ('address_line_1', 'address_line_2', 'city', 'state', 'country', 'profile_picture')
+
+   def __init__(self, *args, **kwargs):
+      super(UserProfileForm, self).__init__(*args, **kwargs)
+      for field in self.fields:
+         self.fields[field].widget.attrs['class'] = 'form-control'

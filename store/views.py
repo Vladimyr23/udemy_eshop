@@ -5,7 +5,7 @@ from django.contrib import messages
 from django.views.decorators.csrf import csrf_exempt
 
 
-from .models import Product, ReviewRating
+from .models import Product, ReviewRating, ProductGallery
 from category.models import Category
 
 from carts.models import CartItem
@@ -60,8 +60,8 @@ def product_details(request, category_slug, product_slug):
     # Get the reviews
     reviews = ReviewRating.objects.filter(product_id=single_product.id, status=True)
 
-    # # Get the product gallery
-    # product_gallery = Product.objects.get(id=single_product.id).productgallery_set.all()
+    # Get the product gallery
+    product_gallery = ProductGallery.objects.filter(product_id=single_product.id)#.productgallery_set.all()
 
        
     context = {
@@ -69,7 +69,7 @@ def product_details(request, category_slug, product_slug):
         'in_cart': in_cart,
         'orderproduct': orderproduct,
         'reviews': reviews,
-        # 'product_gallery': product_gallery,
+        'product_gallery': product_gallery,
     }
     return render(request, 'store/product_details.html', context)
 

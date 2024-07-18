@@ -1,0 +1,66 @@
+/* Hide Radio Buttons */
+.rate > input {
+    display: none;
+}
+
+.rate{
+    display: inline-block;
+    border: 0;
+    padding: 0;
+}
+
+.rate > label {
+    float: right;
+}
+
+/* Showing the stars */
+.rate > label:before {
+    display: inline-block;
+    font-size: 1.1rem;
+    padding: 0.3rem .2rem;
+    margin: 0;
+    cursor: pointer;
+    font-family: FontAwesome;
+    /* color: #ffffff; */
+    content: "\f005";
+}
+
+/* Half Star */
+.rate .half:before {
+    content: "\f089";
+    position: absolute;
+    padding-right: 0;
+}
+
+/* Click and hover */
+.rate > input:checked ~ label, .rate > label:hover, .rate > label:hover ~ label {
+    color: #FFD600;
+}
+
+/* Hover highlight */
+.rate > input:checked + label:hover, .rate > input:checked ~ label:hover, .rate > label:hover ~ input:checked ~ label, .rate > input:checked ~ label:hover ~ label {
+    color: #FFED85;
+}
+
+.rating-star i{
+    color: #FFD600 !important;
+}
+
+ul.thumb{
+    margin: 0 auto;
+    padding: 0;
+    float: left;
+}
+
+ul.thumb li{
+    list-style: none;
+    margin: 10px;
+}
+
+ul.thumb li img{
+    width: 80px;
+    height: 80px;
+    border-radius: 0;
+    border: 1px solid grey;
+}
+
