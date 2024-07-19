@@ -1,0 +1,3934 @@
+[
+  {
+    "model": "admin.logentry",
+    "pk": 1,
+    "fields": {
+      "action_time": "2024-06-11T14:26:34.029Z",
+      "user": 1,
+      "content_type": 6,
+      "object_id": "1",
+      "object_repr": "Shirts",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 2,
+    "fields": {
+      "action_time": "2024-06-11T14:31:17.577Z",
+      "user": 1,
+      "content_type": 6,
+      "object_id": "2",
+      "object_repr": "t-Shirt",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 3,
+    "fields": {
+      "action_time": "2024-06-11T14:32:12.064Z",
+      "user": 1,
+      "content_type": 6,
+      "object_id": "3",
+      "object_repr": "Jackets",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 4,
+    "fields": {
+      "action_time": "2024-06-11T14:32:48.023Z",
+      "user": 1,
+      "content_type": 6,
+      "object_id": "4",
+      "object_repr": "Jeans",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 5,
+    "fields": {
+      "action_time": "2024-06-11T14:33:13.189Z",
+      "user": 1,
+      "content_type": 6,
+      "object_id": "5",
+      "object_repr": "Shoes",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 6,
+    "fields": {
+      "action_time": "2024-06-12T14:30:52.118Z",
+      "user": 1,
+      "content_type": 8,
+      "object_id": "1",
+      "object_repr": "ATX-jeans",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 7,
+    "fields": {
+      "action_time": "2024-06-12T14:32:46.684Z",
+      "user": 1,
+      "content_type": 8,
+      "object_id": "2",
+      "object_repr": "Blue-shirt",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 8,
+    "fields": {
+      "action_time": "2024-06-12T14:33:55.212Z",
+      "user": 1,
+      "content_type": 8,
+      "object_id": "3",
+      "object_repr": "Great Tshirt",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 9,
+    "fields": {
+      "action_time": "2024-06-12T14:35:28.725Z",
+      "user": 1,
+      "content_type": 8,
+      "object_id": "4",
+      "object_repr": "Jordan True Right Basketball shoe",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 10,
+    "fields": {
+      "action_time": "2024-06-12T14:36:57.670Z",
+      "user": 1,
+      "content_type": 8,
+      "object_id": "5",
+      "object_repr": "Mavi jeans",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 11,
+    "fields": {
+      "action_time": "2024-06-12T14:38:20.070Z",
+      "user": 1,
+      "content_type": 8,
+      "object_id": "6",
+      "object_repr": "Puma Ferrari Shoes",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 12,
+    "fields": {
+      "action_time": "2024-06-12T14:39:55.508Z",
+      "user": 1,
+      "content_type": 8,
+      "object_id": "7",
+      "object_repr": "US Polo Assn Jacket",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 13,
+    "fields": {
+      "action_time": "2024-06-12T14:41:12.707Z",
+      "user": 1,
+      "content_type": 8,
+      "object_id": "8",
+      "object_repr": "Wrangler Shirts",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 14,
+    "fields": {
+      "action_time": "2024-06-12T14:41:51.974Z",
+      "user": 1,
+      "content_type": 8,
+      "object_id": "1",
+      "object_repr": "ATX jeans",
+      "action_flag": 2,
+      "change_message": "[{\"changed\": {\"fields\": [\"Product name\"]}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 15,
+    "fields": {
+      "action_time": "2024-06-12T14:42:10.753Z",
+      "user": 1,
+      "content_type": 8,
+      "object_id": "2",
+      "object_repr": "RXN Blue shirt",
+      "action_flag": 2,
+      "change_message": "[{\"changed\": {\"fields\": [\"Product name\"]}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 16,
+    "fields": {
+      "action_time": "2024-06-18T10:47:40.407Z",
+      "user": 1,
+      "content_type": 8,
+      "object_id": "3",
+      "object_repr": "Great Tshirt",
+      "action_flag": 2,
+      "change_message": "[{\"changed\": {\"fields\": [\"Stock\"]}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 17,
+    "fields": {
+      "action_time": "2024-06-20T09:07:21.297Z",
+      "user": 1,
+      "content_type": 8,
+      "object_id": "1",
+      "object_repr": "ATX jeans",
+      "action_flag": 2,
+      "change_message": "[{\"changed\": {\"fields\": [\"Description\"]}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 18,
+    "fields": {
+      "action_time": "2024-06-20T10:18:30.339Z",
+      "user": 1,
+      "content_type": 11,
+      "object_id": "1",
+      "object_repr": "Red",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 19,
+    "fields": {
+      "action_time": "2024-06-20T10:18:59.631Z",
+      "user": 1,
+      "content_type": 11,
+      "object_id": "2",
+      "object_repr": "Green",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 20,
+    "fields": {
+      "action_time": "2024-06-20T10:19:11.818Z",
+      "user": 1,
+      "content_type": 11,
+      "object_id": "3",
+      "object_repr": "Blue",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 21,
+    "fields": {
+      "action_time": "2024-06-20T10:25:09.956Z",
+      "user": 1,
+      "content_type": 11,
+      "object_id": "4",
+      "object_repr": "Variation object (4)",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 22,
+    "fields": {
+      "action_time": "2024-06-20T10:33:39.539Z",
+      "user": 1,
+      "content_type": 11,
+      "object_id": "1",
+      "object_repr": "Variation object (1)",
+      "action_flag": 2,
+      "change_message": "[{\"changed\": {\"fields\": [\"Variation value\"]}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 23,
+    "fields": {
+      "action_time": "2024-06-21T08:58:59.838Z",
+      "user": 1,
+      "content_type": 11,
+      "object_id": "5",
+      "object_repr": "Variation object (5)",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 24,
+    "fields": {
+      "action_time": "2024-06-21T08:59:20.158Z",
+      "user": 1,
+      "content_type": 11,
+      "object_id": "6",
+      "object_repr": "Variation object (6)",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 25,
+    "fields": {
+      "action_time": "2024-06-21T08:59:37.840Z",
+      "user": 1,
+      "content_type": 11,
+      "object_id": "7",
+      "object_repr": "Variation object (7)",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 26,
+    "fields": {
+      "action_time": "2024-06-21T09:00:05.132Z",
+      "user": 1,
+      "content_type": 11,
+      "object_id": "8",
+      "object_repr": "Variation object (8)",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 27,
+    "fields": {
+      "action_time": "2024-06-21T10:40:39.625Z",
+      "user": 1,
+      "content_type": 9,
+      "object_id": "1",
+      "object_repr": "4xqvfzhyktacyyyl74hzbur9gejxmevi",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 28,
+    "fields": {
+      "action_time": "2024-06-24T10:41:53.984Z",
+      "user": 1,
+      "content_type": 7,
+      "object_id": "2",
+      "object_repr": "joh.doe@gmail.com",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 29,
+    "fields": {
+      "action_time": "2024-06-28T08:38:08.838Z",
+      "user": 1,
+      "content_type": 7,
+      "object_id": "4",
+      "object_repr": "vladimir.yesipov@aisus.co.uk.com",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 30,
+    "fields": {
+      "action_time": "2024-06-28T10:18:57.277Z",
+      "user": 1,
+      "content_type": 7,
+      "object_id": "5",
+      "object_repr": "vladimir.yesipov@aisus.co.uk",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 31,
+    "fields": {
+      "action_time": "2024-06-28T10:21:30.347Z",
+      "user": 1,
+      "content_type": 7,
+      "object_id": "6",
+      "object_repr": "vladimir.yesipov@aisus.co.uk",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 32,
+    "fields": {
+      "action_time": "2024-06-28T10:23:27.675Z",
+      "user": 1,
+      "content_type": 7,
+      "object_id": "7",
+      "object_repr": "vladimir.yesipov@aisus.co.uk",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 33,
+    "fields": {
+      "action_time": "2024-06-28T10:37:40.754Z",
+      "user": 1,
+      "content_type": 7,
+      "object_id": "8",
+      "object_repr": "vladimir.yesipov@aisus.co.uk",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 34,
+    "fields": {
+      "action_time": "2024-06-28T11:33:46.779Z",
+      "user": 1,
+      "content_type": 7,
+      "object_id": "9",
+      "object_repr": "vladimir.yesipov@aisus.co.uk",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 35,
+    "fields": {
+      "action_time": "2024-07-01T08:56:40.372Z",
+      "user": 1,
+      "content_type": 10,
+      "object_id": "27",
+      "object_repr": "CartItem object (27)",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 36,
+    "fields": {
+      "action_time": "2024-07-01T08:56:40.380Z",
+      "user": 1,
+      "content_type": 10,
+      "object_id": "26",
+      "object_repr": "CartItem object (26)",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 37,
+    "fields": {
+      "action_time": "2024-07-01T08:56:40.389Z",
+      "user": 1,
+      "content_type": 10,
+      "object_id": "25",
+      "object_repr": "CartItem object (25)",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 38,
+    "fields": {
+      "action_time": "2024-07-01T08:56:40.398Z",
+      "user": 1,
+      "content_type": 10,
+      "object_id": "24",
+      "object_repr": "CartItem object (24)",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 39,
+    "fields": {
+      "action_time": "2024-07-01T08:56:40.406Z",
+      "user": 1,
+      "content_type": 10,
+      "object_id": "23",
+      "object_repr": "CartItem object (23)",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 40,
+    "fields": {
+      "action_time": "2024-07-01T08:56:40.413Z",
+      "user": 1,
+      "content_type": 10,
+      "object_id": "22",
+      "object_repr": "CartItem object (22)",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 41,
+    "fields": {
+      "action_time": "2024-07-01T08:56:40.421Z",
+      "user": 1,
+      "content_type": 10,
+      "object_id": "21",
+      "object_repr": "CartItem object (21)",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 42,
+    "fields": {
+      "action_time": "2024-07-01T08:59:37.803Z",
+      "user": 1,
+      "content_type": 10,
+      "object_id": "28",
+      "object_repr": "CartItem object (28)",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 43,
+    "fields": {
+      "action_time": "2024-07-01T09:00:33.556Z",
+      "user": 1,
+      "content_type": 10,
+      "object_id": "29",
+      "object_repr": "CartItem object (29)",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 44,
+    "fields": {
+      "action_time": "2024-07-01T09:17:09.463Z",
+      "user": 1,
+      "content_type": 9,
+      "object_id": "9",
+      "object_repr": "39wm7au5ffy3chcdykriqeln0c645d8f",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 45,
+    "fields": {
+      "action_time": "2024-07-01T09:17:09.472Z",
+      "user": 1,
+      "content_type": 9,
+      "object_id": "8",
+      "object_repr": "luiim0qsj2n1o4y4pytmxot74trryxm9",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 46,
+    "fields": {
+      "action_time": "2024-07-01T09:17:09.481Z",
+      "user": 1,
+      "content_type": 9,
+      "object_id": "7",
+      "object_repr": "izrkfus9vg5tbc431ofrzo8o4mbkwj5b",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 47,
+    "fields": {
+      "action_time": "2024-07-01T09:17:09.489Z",
+      "user": 1,
+      "content_type": 9,
+      "object_id": "6",
+      "object_repr": "birri3pp0r3g5rcympvwc4a41ho0h3qw",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 48,
+    "fields": {
+      "action_time": "2024-07-01T09:17:09.496Z",
+      "user": 1,
+      "content_type": 9,
+      "object_id": "5",
+      "object_repr": "4hrgx5x2gydrk1w5hq3akdsvswq0c02f",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 49,
+    "fields": {
+      "action_time": "2024-07-01T09:17:09.504Z",
+      "user": 1,
+      "content_type": 9,
+      "object_id": "4",
+      "object_repr": "w21qzcj38qr39pm4ah55oypdmsauzxo6",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 50,
+    "fields": {
+      "action_time": "2024-07-01T09:17:09.511Z",
+      "user": 1,
+      "content_type": 9,
+      "object_id": "3",
+      "object_repr": "j0vxghe9zy7mqw7pkh3b3mbr8c7io40y",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 51,
+    "fields": {
+      "action_time": "2024-07-01T09:17:09.520Z",
+      "user": 1,
+      "content_type": 9,
+      "object_id": "2",
+      "object_repr": "4xqvfzhyktacyyyl74hzbur9gejxmevi",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 52,
+    "fields": {
+      "action_time": "2024-07-01T09:34:20.200Z",
+      "user": 1,
+      "content_type": 9,
+      "object_id": "12",
+      "object_repr": "h0ew1li2p8wtxj6zb1uv2alusn88lwsy",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 53,
+    "fields": {
+      "action_time": "2024-07-01T09:34:20.210Z",
+      "user": 1,
+      "content_type": 9,
+      "object_id": "11",
+      "object_repr": "tlymhkp6vp5aep03fxsap2sbltfdcugp",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 54,
+    "fields": {
+      "action_time": "2024-07-01T09:34:20.218Z",
+      "user": 1,
+      "content_type": 9,
+      "object_id": "10",
+      "object_repr": "gqmpajgjr54hqcdlixae14cgaesrhtoa",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 55,
+    "fields": {
+      "action_time": "2024-07-01T10:03:10.099Z",
+      "user": 1,
+      "content_type": 9,
+      "object_id": "14",
+      "object_repr": "4k5ugl1776g5ngnatw8xen06lh5tkt5r",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 56,
+    "fields": {
+      "action_time": "2024-07-01T10:03:10.107Z",
+      "user": 1,
+      "content_type": 9,
+      "object_id": "13",
+      "object_repr": "mr64hk6f50wxklz0qt94q1883sgnz43h",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 57,
+    "fields": {
+      "action_time": "2024-07-01T10:03:21.394Z",
+      "user": 1,
+      "content_type": 10,
+      "object_id": "35",
+      "object_repr": "CartItem object (35)",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 58,
+    "fields": {
+      "action_time": "2024-07-02T09:35:21.926Z",
+      "user": 1,
+      "content_type": 11,
+      "object_id": "9",
+      "object_repr": "Blue",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 59,
+    "fields": {
+      "action_time": "2024-07-02T09:35:39.717Z",
+      "user": 1,
+      "content_type": 11,
+      "object_id": "10",
+      "object_repr": "Small",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 60,
+    "fields": {
+      "action_time": "2024-07-02T09:35:57.221Z",
+      "user": 1,
+      "content_type": 11,
+      "object_id": "11",
+      "object_repr": "Medium",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 61,
+    "fields": {
+      "action_time": "2024-07-02T09:36:11.518Z",
+      "user": 1,
+      "content_type": 11,
+      "object_id": "12",
+      "object_repr": "Large",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 62,
+    "fields": {
+      "action_time": "2024-07-02T09:36:37.412Z",
+      "user": 1,
+      "content_type": 11,
+      "object_id": "13",
+      "object_repr": "Extra Large",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 63,
+    "fields": {
+      "action_time": "2024-07-02T09:40:01.127Z",
+      "user": 1,
+      "content_type": 13,
+      "object_id": "16",
+      "object_repr": "Vlad",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 64,
+    "fields": {
+      "action_time": "2024-07-02T09:40:01.136Z",
+      "user": 1,
+      "content_type": 13,
+      "object_id": "15",
+      "object_repr": "John",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 65,
+    "fields": {
+      "action_time": "2024-07-02T09:40:01.144Z",
+      "user": 1,
+      "content_type": 13,
+      "object_id": "14",
+      "object_repr": "John",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 66,
+    "fields": {
+      "action_time": "2024-07-02T09:40:01.153Z",
+      "user": 1,
+      "content_type": 13,
+      "object_id": "13",
+      "object_repr": "John",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 67,
+    "fields": {
+      "action_time": "2024-07-02T09:40:01.161Z",
+      "user": 1,
+      "content_type": 13,
+      "object_id": "12",
+      "object_repr": "John",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 68,
+    "fields": {
+      "action_time": "2024-07-02T09:40:01.170Z",
+      "user": 1,
+      "content_type": 13,
+      "object_id": "11",
+      "object_repr": "John",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 69,
+    "fields": {
+      "action_time": "2024-07-02T09:40:01.178Z",
+      "user": 1,
+      "content_type": 13,
+      "object_id": "10",
+      "object_repr": "John",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 70,
+    "fields": {
+      "action_time": "2024-07-02T09:40:01.186Z",
+      "user": 1,
+      "content_type": 13,
+      "object_id": "9",
+      "object_repr": "John",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 71,
+    "fields": {
+      "action_time": "2024-07-02T09:40:01.194Z",
+      "user": 1,
+      "content_type": 13,
+      "object_id": "8",
+      "object_repr": "John",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 72,
+    "fields": {
+      "action_time": "2024-07-02T09:40:01.202Z",
+      "user": 1,
+      "content_type": 13,
+      "object_id": "7",
+      "object_repr": "John",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 73,
+    "fields": {
+      "action_time": "2024-07-02T09:40:01.210Z",
+      "user": 1,
+      "content_type": 13,
+      "object_id": "6",
+      "object_repr": "John",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 74,
+    "fields": {
+      "action_time": "2024-07-02T09:40:01.218Z",
+      "user": 1,
+      "content_type": 13,
+      "object_id": "5",
+      "object_repr": "John",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 75,
+    "fields": {
+      "action_time": "2024-07-02T09:40:01.226Z",
+      "user": 1,
+      "content_type": 13,
+      "object_id": "4",
+      "object_repr": "Vlad",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 76,
+    "fields": {
+      "action_time": "2024-07-02T09:40:01.235Z",
+      "user": 1,
+      "content_type": 13,
+      "object_id": "3",
+      "object_repr": "Vladimir",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 77,
+    "fields": {
+      "action_time": "2024-07-02T09:40:01.243Z",
+      "user": 1,
+      "content_type": 13,
+      "object_id": "2",
+      "object_repr": "Vladimir",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 78,
+    "fields": {
+      "action_time": "2024-07-02T09:40:01.252Z",
+      "user": 1,
+      "content_type": 13,
+      "object_id": "1",
+      "object_repr": "Vladimir",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 79,
+    "fields": {
+      "action_time": "2024-07-03T12:06:10.676Z",
+      "user": 1,
+      "content_type": 13,
+      "object_id": "29",
+      "object_repr": "Vladimir",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 80,
+    "fields": {
+      "action_time": "2024-07-03T12:06:10.686Z",
+      "user": 1,
+      "content_type": 13,
+      "object_id": "28",
+      "object_repr": "Vladimir",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 81,
+    "fields": {
+      "action_time": "2024-07-03T12:06:10.696Z",
+      "user": 1,
+      "content_type": 13,
+      "object_id": "27",
+      "object_repr": "Vladimir",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 82,
+    "fields": {
+      "action_time": "2024-07-03T12:06:10.705Z",
+      "user": 1,
+      "content_type": 13,
+      "object_id": "26",
+      "object_repr": "Vladimir",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 83,
+    "fields": {
+      "action_time": "2024-07-03T12:06:10.714Z",
+      "user": 1,
+      "content_type": 13,
+      "object_id": "25",
+      "object_repr": "Vladimir",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 84,
+    "fields": {
+      "action_time": "2024-07-03T12:06:10.723Z",
+      "user": 1,
+      "content_type": 13,
+      "object_id": "24",
+      "object_repr": "Vladimir",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 85,
+    "fields": {
+      "action_time": "2024-07-03T12:06:10.732Z",
+      "user": 1,
+      "content_type": 13,
+      "object_id": "23",
+      "object_repr": "Vladimir",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 86,
+    "fields": {
+      "action_time": "2024-07-03T12:06:10.740Z",
+      "user": 1,
+      "content_type": 13,
+      "object_id": "22",
+      "object_repr": "Vladimir",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 87,
+    "fields": {
+      "action_time": "2024-07-03T12:06:10.749Z",
+      "user": 1,
+      "content_type": 13,
+      "object_id": "21",
+      "object_repr": "Vladimir",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 88,
+    "fields": {
+      "action_time": "2024-07-03T12:06:10.757Z",
+      "user": 1,
+      "content_type": 13,
+      "object_id": "20",
+      "object_repr": "Vladimir",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 89,
+    "fields": {
+      "action_time": "2024-07-03T12:06:10.766Z",
+      "user": 1,
+      "content_type": 13,
+      "object_id": "19",
+      "object_repr": "Vladimir",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 90,
+    "fields": {
+      "action_time": "2024-07-03T12:06:10.775Z",
+      "user": 1,
+      "content_type": 13,
+      "object_id": "18",
+      "object_repr": "Vladimir",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 91,
+    "fields": {
+      "action_time": "2024-07-03T12:06:10.783Z",
+      "user": 1,
+      "content_type": 13,
+      "object_id": "17",
+      "object_repr": "Vladimir",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 92,
+    "fields": {
+      "action_time": "2024-07-03T13:27:08.924Z",
+      "user": 1,
+      "content_type": 8,
+      "object_id": "8",
+      "object_repr": "Wrangler Shirts",
+      "action_flag": 2,
+      "change_message": "[{\"changed\": {\"fields\": [\"Price\", \"Stock\"]}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 93,
+    "fields": {
+      "action_time": "2024-07-03T13:27:30.052Z",
+      "user": 1,
+      "content_type": 8,
+      "object_id": "7",
+      "object_repr": "US Polo Assn Jacket",
+      "action_flag": 2,
+      "change_message": "[{\"changed\": {\"fields\": [\"Price\", \"Stock\"]}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 94,
+    "fields": {
+      "action_time": "2024-07-03T13:28:12.781Z",
+      "user": 1,
+      "content_type": 8,
+      "object_id": "6",
+      "object_repr": "Puma Ferrari Shoes",
+      "action_flag": 2,
+      "change_message": "[{\"changed\": {\"fields\": [\"Price\", \"Stock\"]}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 95,
+    "fields": {
+      "action_time": "2024-07-03T13:28:34.257Z",
+      "user": 1,
+      "content_type": 8,
+      "object_id": "5",
+      "object_repr": "Mavi jeans",
+      "action_flag": 2,
+      "change_message": "[{\"changed\": {\"fields\": [\"Price\", \"Stock\"]}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 96,
+    "fields": {
+      "action_time": "2024-07-03T13:35:19.778Z",
+      "user": 1,
+      "content_type": 8,
+      "object_id": "4",
+      "object_repr": "Jordan True Right Basketball shoe",
+      "action_flag": 2,
+      "change_message": "[{\"changed\": {\"fields\": [\"Price\"]}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 97,
+    "fields": {
+      "action_time": "2024-07-03T13:35:31.130Z",
+      "user": 1,
+      "content_type": 8,
+      "object_id": "3",
+      "object_repr": "Great Tshirt",
+      "action_flag": 2,
+      "change_message": "[]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 98,
+    "fields": {
+      "action_time": "2024-07-03T13:35:40.474Z",
+      "user": 1,
+      "content_type": 8,
+      "object_id": "2",
+      "object_repr": "RXN Blue shirt",
+      "action_flag": 2,
+      "change_message": "[{\"changed\": {\"fields\": [\"Price\"]}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 99,
+    "fields": {
+      "action_time": "2024-07-03T13:35:52.502Z",
+      "user": 1,
+      "content_type": 8,
+      "object_id": "1",
+      "object_repr": "ATX jeans",
+      "action_flag": 2,
+      "change_message": "[{\"changed\": {\"fields\": [\"Price\"]}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 100,
+    "fields": {
+      "action_time": "2024-07-03T13:47:29.454Z",
+      "user": 1,
+      "content_type": 13,
+      "object_id": "36",
+      "object_repr": "Vladimir",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 101,
+    "fields": {
+      "action_time": "2024-07-03T13:47:29.463Z",
+      "user": 1,
+      "content_type": 13,
+      "object_id": "35",
+      "object_repr": "Vladimir",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 102,
+    "fields": {
+      "action_time": "2024-07-03T13:47:29.472Z",
+      "user": 1,
+      "content_type": 13,
+      "object_id": "34",
+      "object_repr": "Vladimir",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 103,
+    "fields": {
+      "action_time": "2024-07-03T13:47:29.480Z",
+      "user": 1,
+      "content_type": 13,
+      "object_id": "33",
+      "object_repr": "Vladimir",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 104,
+    "fields": {
+      "action_time": "2024-07-03T13:47:29.488Z",
+      "user": 1,
+      "content_type": 13,
+      "object_id": "32",
+      "object_repr": "Vladimir",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 105,
+    "fields": {
+      "action_time": "2024-07-03T13:47:29.496Z",
+      "user": 1,
+      "content_type": 13,
+      "object_id": "31",
+      "object_repr": "Vladimir",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 106,
+    "fields": {
+      "action_time": "2024-07-03T13:47:29.504Z",
+      "user": 1,
+      "content_type": 13,
+      "object_id": "30",
+      "object_repr": "Vladimir",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 107,
+    "fields": {
+      "action_time": "2024-07-03T14:28:57.440Z",
+      "user": 1,
+      "content_type": 8,
+      "object_id": "2",
+      "object_repr": "RXN Blue shirt",
+      "action_flag": 2,
+      "change_message": "[{\"changed\": {\"fields\": [\"Stock\"]}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 108,
+    "fields": {
+      "action_time": "2024-07-10T11:59:49.062Z",
+      "user": 1,
+      "content_type": 11,
+      "object_id": "14",
+      "object_repr": "Small",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 109,
+    "fields": {
+      "action_time": "2024-07-10T12:00:02.496Z",
+      "user": 1,
+      "content_type": 11,
+      "object_id": "15",
+      "object_repr": "Medium",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 110,
+    "fields": {
+      "action_time": "2024-07-10T12:00:14.856Z",
+      "user": 1,
+      "content_type": 11,
+      "object_id": "16",
+      "object_repr": "Large",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 111,
+    "fields": {
+      "action_time": "2024-07-10T12:00:24.876Z",
+      "user": 1,
+      "content_type": 11,
+      "object_id": "17",
+      "object_repr": "Extra Large",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 112,
+    "fields": {
+      "action_time": "2024-07-10T12:00:40.907Z",
+      "user": 1,
+      "content_type": 11,
+      "object_id": "18",
+      "object_repr": "Blue",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 113,
+    "fields": {
+      "action_time": "2024-07-10T12:00:55.480Z",
+      "user": 1,
+      "content_type": 11,
+      "object_id": "19",
+      "object_repr": "Red",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 114,
+    "fields": {
+      "action_time": "2024-07-10T12:01:14.501Z",
+      "user": 1,
+      "content_type": 11,
+      "object_id": "20",
+      "object_repr": "Yellow",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 115,
+    "fields": {
+      "action_time": "2024-07-11T13:43:49.640Z",
+      "user": 1,
+      "content_type": 15,
+      "object_id": "2",
+      "object_repr": "Test",
+      "action_flag": 2,
+      "change_message": "[{\"changed\": {\"fields\": [\"Rating\"]}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 116,
+    "fields": {
+      "action_time": "2024-07-11T14:00:51.814Z",
+      "user": 1,
+      "content_type": 15,
+      "object_id": "1",
+      "object_repr": "Update Test1",
+      "action_flag": 2,
+      "change_message": "[{\"changed\": {\"fields\": [\"Rating\"]}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 117,
+    "fields": {
+      "action_time": "2024-07-11T14:02:44.301Z",
+      "user": 1,
+      "content_type": 15,
+      "object_id": "1",
+      "object_repr": "Update Test1",
+      "action_flag": 2,
+      "change_message": "[{\"changed\": {\"fields\": [\"Rating\"]}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 118,
+    "fields": {
+      "action_time": "2024-07-12T09:34:53.432Z",
+      "user": 1,
+      "content_type": 7,
+      "object_id": "1",
+      "object_repr": "vladimyr.yes@gmail.com",
+      "action_flag": 2,
+      "change_message": "[{\"changed\": {\"fields\": [\"Phone number\"]}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 119,
+    "fields": {
+      "action_time": "2024-07-12T09:46:42.637Z",
+      "user": 1,
+      "content_type": 7,
+      "object_id": "3",
+      "object_repr": "john.doe@gmail.com",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 120,
+    "fields": {
+      "action_time": "2024-07-12T10:58:25.141Z",
+      "user": 1,
+      "content_type": 16,
+      "object_id": "1",
+      "object_repr": "Vladimir",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 121,
+    "fields": {
+      "action_time": "2024-07-12T11:58:59.839Z",
+      "user": 1,
+      "content_type": 16,
+      "object_id": "1",
+      "object_repr": "Vladimir",
+      "action_flag": 2,
+      "change_message": "[{\"changed\": {\"fields\": [\"Profile picture\"]}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 122,
+    "fields": {
+      "action_time": "2024-07-18T09:54:26.756Z",
+      "user": 1,
+      "content_type": 8,
+      "object_id": "1",
+      "object_repr": "ATX jeans",
+      "action_flag": 2,
+      "change_message": "[{\"added\": {\"name\": \"productgallery\", \"object\": \"ATX jeans\"}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 123,
+    "fields": {
+      "action_time": "2024-07-18T10:06:54.722Z",
+      "user": 1,
+      "content_type": 8,
+      "object_id": "1",
+      "object_repr": "ATX jeans",
+      "action_flag": 2,
+      "change_message": "[{\"changed\": {\"name\": \"productgallery\", \"object\": \"ATX jeans\", \"fields\": [\"Image\"]}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 124,
+    "fields": {
+      "action_time": "2024-07-18T10:07:08.563Z",
+      "user": 1,
+      "content_type": 8,
+      "object_id": "1",
+      "object_repr": "ATX jeans",
+      "action_flag": 2,
+      "change_message": "[{\"added\": {\"name\": \"productgallery\", \"object\": \"ATX jeans\"}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 125,
+    "fields": {
+      "action_time": "2024-07-18T10:07:45.355Z",
+      "user": 1,
+      "content_type": 8,
+      "object_id": "1",
+      "object_repr": "ATX jeans",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 126,
+    "fields": {
+      "action_time": "2024-07-18T10:09:25.766Z",
+      "user": 1,
+      "content_type": 8,
+      "object_id": "9",
+      "object_repr": "ATX-jeans",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}, {\"added\": {\"name\": \"productgallery\", \"object\": \"ATX-jeans\"}}, {\"added\": {\"name\": \"productgallery\", \"object\": \"ATX-jeans\"}}, {\"added\": {\"name\": \"productgallery\", \"object\": \"ATX-jeans\"}}]"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 1,
+    "fields": {
+      "name": "Can add log entry",
+      "content_type": 1,
+      "codename": "add_logentry"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 2,
+    "fields": {
+      "name": "Can change log entry",
+      "content_type": 1,
+      "codename": "change_logentry"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 3,
+    "fields": {
+      "name": "Can delete log entry",
+      "content_type": 1,
+      "codename": "delete_logentry"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 4,
+    "fields": {
+      "name": "Can view log entry",
+      "content_type": 1,
+      "codename": "view_logentry"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 5,
+    "fields": {
+      "name": "Can add permission",
+      "content_type": 2,
+      "codename": "add_permission"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 6,
+    "fields": {
+      "name": "Can change permission",
+      "content_type": 2,
+      "codename": "change_permission"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 7,
+    "fields": {
+      "name": "Can delete permission",
+      "content_type": 2,
+      "codename": "delete_permission"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 8,
+    "fields": {
+      "name": "Can view permission",
+      "content_type": 2,
+      "codename": "view_permission"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 9,
+    "fields": {
+      "name": "Can add group",
+      "content_type": 3,
+      "codename": "add_group"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 10,
+    "fields": {
+      "name": "Can change group",
+      "content_type": 3,
+      "codename": "change_group"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 11,
+    "fields": {
+      "name": "Can delete group",
+      "content_type": 3,
+      "codename": "delete_group"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 12,
+    "fields": {
+      "name": "Can view group",
+      "content_type": 3,
+      "codename": "view_group"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 13,
+    "fields": {
+      "name": "Can add content type",
+      "content_type": 4,
+      "codename": "add_contenttype"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 14,
+    "fields": {
+      "name": "Can change content type",
+      "content_type": 4,
+      "codename": "change_contenttype"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 15,
+    "fields": {
+      "name": "Can delete content type",
+      "content_type": 4,
+      "codename": "delete_contenttype"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 16,
+    "fields": {
+      "name": "Can view content type",
+      "content_type": 4,
+      "codename": "view_contenttype"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 17,
+    "fields": {
+      "name": "Can add session",
+      "content_type": 5,
+      "codename": "add_session"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 18,
+    "fields": {
+      "name": "Can change session",
+      "content_type": 5,
+      "codename": "change_session"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 19,
+    "fields": {
+      "name": "Can delete session",
+      "content_type": 5,
+      "codename": "delete_session"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 20,
+    "fields": {
+      "name": "Can view session",
+      "content_type": 5,
+      "codename": "view_session"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 21,
+    "fields": {
+      "name": "Can add category",
+      "content_type": 6,
+      "codename": "add_category"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 22,
+    "fields": {
+      "name": "Can change category",
+      "content_type": 6,
+      "codename": "change_category"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 23,
+    "fields": {
+      "name": "Can delete category",
+      "content_type": 6,
+      "codename": "delete_category"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 24,
+    "fields": {
+      "name": "Can view category",
+      "content_type": 6,
+      "codename": "view_category"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 25,
+    "fields": {
+      "name": "Can add account",
+      "content_type": 7,
+      "codename": "add_account"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 26,
+    "fields": {
+      "name": "Can change account",
+      "content_type": 7,
+      "codename": "change_account"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 27,
+    "fields": {
+      "name": "Can delete account",
+      "content_type": 7,
+      "codename": "delete_account"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 28,
+    "fields": {
+      "name": "Can view account",
+      "content_type": 7,
+      "codename": "view_account"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 29,
+    "fields": {
+      "name": "Can add product",
+      "content_type": 8,
+      "codename": "add_product"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 30,
+    "fields": {
+      "name": "Can change product",
+      "content_type": 8,
+      "codename": "change_product"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 31,
+    "fields": {
+      "name": "Can delete product",
+      "content_type": 8,
+      "codename": "delete_product"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 32,
+    "fields": {
+      "name": "Can view product",
+      "content_type": 8,
+      "codename": "view_product"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 33,
+    "fields": {
+      "name": "Can add cart",
+      "content_type": 9,
+      "codename": "add_cart"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 34,
+    "fields": {
+      "name": "Can change cart",
+      "content_type": 9,
+      "codename": "change_cart"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 35,
+    "fields": {
+      "name": "Can delete cart",
+      "content_type": 9,
+      "codename": "delete_cart"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 36,
+    "fields": {
+      "name": "Can view cart",
+      "content_type": 9,
+      "codename": "view_cart"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 37,
+    "fields": {
+      "name": "Can add cart item",
+      "content_type": 10,
+      "codename": "add_cartitem"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 38,
+    "fields": {
+      "name": "Can change cart item",
+      "content_type": 10,
+      "codename": "change_cartitem"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 39,
+    "fields": {
+      "name": "Can delete cart item",
+      "content_type": 10,
+      "codename": "delete_cartitem"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 40,
+    "fields": {
+      "name": "Can view cart item",
+      "content_type": 10,
+      "codename": "view_cartitem"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 41,
+    "fields": {
+      "name": "Can add variation",
+      "content_type": 11,
+      "codename": "add_variation"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 42,
+    "fields": {
+      "name": "Can change variation",
+      "content_type": 11,
+      "codename": "change_variation"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 43,
+    "fields": {
+      "name": "Can delete variation",
+      "content_type": 11,
+      "codename": "delete_variation"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 44,
+    "fields": {
+      "name": "Can view variation",
+      "content_type": 11,
+      "codename": "view_variation"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 45,
+    "fields": {
+      "name": "Can add order product",
+      "content_type": 12,
+      "codename": "add_orderproduct"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 46,
+    "fields": {
+      "name": "Can change order product",
+      "content_type": 12,
+      "codename": "change_orderproduct"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 47,
+    "fields": {
+      "name": "Can delete order product",
+      "content_type": 12,
+      "codename": "delete_orderproduct"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 48,
+    "fields": {
+      "name": "Can view order product",
+      "content_type": 12,
+      "codename": "view_orderproduct"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 49,
+    "fields": {
+      "name": "Can add order",
+      "content_type": 13,
+      "codename": "add_order"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 50,
+    "fields": {
+      "name": "Can change order",
+      "content_type": 13,
+      "codename": "change_order"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 51,
+    "fields": {
+      "name": "Can delete order",
+      "content_type": 13,
+      "codename": "delete_order"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 52,
+    "fields": {
+      "name": "Can view order",
+      "content_type": 13,
+      "codename": "view_order"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 53,
+    "fields": {
+      "name": "Can add payment",
+      "content_type": 14,
+      "codename": "add_payment"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 54,
+    "fields": {
+      "name": "Can change payment",
+      "content_type": 14,
+      "codename": "change_payment"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 55,
+    "fields": {
+      "name": "Can delete payment",
+      "content_type": 14,
+      "codename": "delete_payment"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 56,
+    "fields": {
+      "name": "Can view payment",
+      "content_type": 14,
+      "codename": "view_payment"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 57,
+    "fields": {
+      "name": "Can add review rating",
+      "content_type": 15,
+      "codename": "add_reviewrating"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 58,
+    "fields": {
+      "name": "Can change review rating",
+      "content_type": 15,
+      "codename": "change_reviewrating"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 59,
+    "fields": {
+      "name": "Can delete review rating",
+      "content_type": 15,
+      "codename": "delete_reviewrating"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 60,
+    "fields": {
+      "name": "Can view review rating",
+      "content_type": 15,
+      "codename": "view_reviewrating"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 61,
+    "fields": {
+      "name": "Can add user profile",
+      "content_type": 16,
+      "codename": "add_userprofile"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 62,
+    "fields": {
+      "name": "Can change user profile",
+      "content_type": 16,
+      "codename": "change_userprofile"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 63,
+    "fields": {
+      "name": "Can delete user profile",
+      "content_type": 16,
+      "codename": "delete_userprofile"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 64,
+    "fields": {
+      "name": "Can view user profile",
+      "content_type": 16,
+      "codename": "view_userprofile"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 65,
+    "fields": {
+      "name": "Can add productgallery",
+      "content_type": 17,
+      "codename": "add_pructgallery"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 66,
+    "fields": {
+      "name": "Can change productgallery",
+      "content_type": 17,
+      "codename": "change_pructgallery"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 67,
+    "fields": {
+      "name": "Can delete productgallery",
+      "content_type": 17,
+      "codename": "delete_pructgallery"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 68,
+    "fields": {
+      "name": "Can view productgallery",
+      "content_type": 17,
+      "codename": "view_pructgallery"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 69,
+    "fields": {
+      "name": "Can add productgallery",
+      "content_type": 17,
+      "codename": "add_productgallery"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 70,
+    "fields": {
+      "name": "Can change productgallery",
+      "content_type": 17,
+      "codename": "change_productgallery"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 71,
+    "fields": {
+      "name": "Can delete productgallery",
+      "content_type": 17,
+      "codename": "delete_productgallery"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 72,
+    "fields": {
+      "name": "Can view productgallery",
+      "content_type": 17,
+      "codename": "view_productgallery"
+    }
+  },
+  {
+    "model": "contenttypes.contenttype",
+    "pk": 1,
+    "fields": { "app_label": "admin", "model": "logentry" }
+  },
+  {
+    "model": "contenttypes.contenttype",
+    "pk": 2,
+    "fields": { "app_label": "auth", "model": "permission" }
+  },
+  {
+    "model": "contenttypes.contenttype",
+    "pk": 3,
+    "fields": { "app_label": "auth", "model": "group" }
+  },
+  {
+    "model": "contenttypes.contenttype",
+    "pk": 4,
+    "fields": { "app_label": "contenttypes", "model": "contenttype" }
+  },
+  {
+    "model": "contenttypes.contenttype",
+    "pk": 5,
+    "fields": { "app_label": "sessions", "model": "session" }
+  },
+  {
+    "model": "contenttypes.contenttype",
+    "pk": 6,
+    "fields": { "app_label": "category", "model": "category" }
+  },
+  {
+    "model": "contenttypes.contenttype",
+    "pk": 7,
+    "fields": { "app_label": "accounts", "model": "account" }
+  },
+  {
+    "model": "contenttypes.contenttype",
+    "pk": 8,
+    "fields": { "app_label": "store", "model": "product" }
+  },
+  {
+    "model": "contenttypes.contenttype",
+    "pk": 9,
+    "fields": { "app_label": "carts", "model": "cart" }
+  },
+  {
+    "model": "contenttypes.contenttype",
+    "pk": 10,
+    "fields": { "app_label": "carts", "model": "cartitem" }
+  },
+  {
+    "model": "contenttypes.contenttype",
+    "pk": 11,
+    "fields": { "app_label": "store", "model": "variation" }
+  },
+  {
+    "model": "contenttypes.contenttype",
+    "pk": 12,
+    "fields": { "app_label": "orders", "model": "orderproduct" }
+  },
+  {
+    "model": "contenttypes.contenttype",
+    "pk": 13,
+    "fields": { "app_label": "orders", "model": "order" }
+  },
+  {
+    "model": "contenttypes.contenttype",
+    "pk": 14,
+    "fields": { "app_label": "orders", "model": "payment" }
+  },
+  {
+    "model": "contenttypes.contenttype",
+    "pk": 15,
+    "fields": { "app_label": "store", "model": "reviewrating" }
+  },
+  {
+    "model": "contenttypes.contenttype",
+    "pk": 16,
+    "fields": { "app_label": "accounts", "model": "userprofile" }
+  },
+  {
+    "model": "contenttypes.contenttype",
+    "pk": 17,
+    "fields": { "app_label": "store", "model": "productgallery" }
+  },
+  {
+    "model": "sessions.session",
+    "pk": "4xqvfzhyktacyyyl74hzbur9gejxmevi",
+    "fields": {
+      "session_data": ".eJxVjMsOwiAQRf-FtSFAeYwu3fcbyMAMUjU0Ke3K-O_apAvd3nPOfYmI21rj1nmJE4mL0OL0uyXMD247oDu22yzz3NZlSnJX5EG7HGfi5_Vw_w4q9vqtHSlIoJLxytiEwImHkIPTypDGcvaGrUVmZSD4YrUHC4ocYsChAKF4fwDWwzfF:1sH2D6:9ILzcyFHjLb1dqREln2j2sC_ne6YoCuUeVHO6-oMMzc",
+      "expire_date": "2024-06-25T14:10:52.407Z"
+    }
+  },
+  {
+    "model": "sessions.session",
+    "pk": "7q5s5tfrjovjg1wips612gqpvqo422de",
+    "fields": {
+      "session_data": ".eJxtjDsOwjAQRO_iGlkb_NtQ0nMGa-21cQA5UhxXiLuTSGmQ6Ebz3sxb9InFRQwgTsJTX4vvLS3-bxkoPlPdCT-o3mcZ57ouU5C7Ig_a5G3m9Loe7s9BoVa2tTMOLA4ua44j4xlQK2JUEHQ2rFLYEiAbREtGaQClsoPAKUc7onbi8wWySjnf:1sNBxx:Fwuzlisby3iDfECOup5-hhuRvGwfUKSra9uV-h2dHDw",
+      "expire_date": "2024-07-12T13:48:41.932Z"
+    }
+  },
+  {
+    "model": "sessions.session",
+    "pk": "927029bs17uaml4fl952d2i3wy68k2q5",
+    "fields": {
+      "session_data": ".eJxVjMsOwiAQRf-FtSFAeYwu3fcbyMAMUjU0Ke3K-O_apAvd3nPOfYmI21rj1nmJE4mL0OL0uyXMD247oDu22yzz3NZlSnJX5EG7HGfi5_Vw_w4q9vqtHSlIoJLxytiEwImHkIPTypDGcvaGrUVmZSD4YrUHC4ocYsChAKF4fwDWwzfF:1sHOuC:iOUBzUeCJwyA659I7Gvm-fHC81ZWns13tSIg3mQ4gn4",
+      "expire_date": "2024-06-26T14:24:52.333Z"
+    }
+  },
+  {
+    "model": "sessions.session",
+    "pk": "94154k9qmls6jahaticmqdpitu2cq0ep",
+    "fields": {
+      "session_data": "e30:1sSGZs:JoyBnmPzxAuME_mf3Dd-u3EbbpkWyX-ocpCsLFSrv3o",
+      "expire_date": "2024-07-26T13:44:48.040Z"
+    }
+  },
+  {
+    "model": "sessions.session",
+    "pk": "olxceov2vzryfqmuqbi12eqnf84www44",
+    "fields": {
+      "session_data": ".eJxVjDsOwjAQBe_iGln-e0lJzxmsdbwhBmKj2KkQdwekNGnfzLw3C41ay7WEXHIPPS_UOi6vwAbpldRSeNDcgpbanljArc9ha7SGnNjAJDtsEccHlT9Idyy3ysda-poj_yt8p41fa6LnZXcPBzO2-VfbJCCCiMoJZSICRdJ-9FYKlSROZ6fIGCQSCrybjHRgQCSL6FFPkJB9vr-6Rd8:1sURZ9:XM_xO9QrIDxLjzbSUfOpzePEYFhfNfoFn_Ks8genGFg",
+      "expire_date": "2024-08-01T13:53:03.590Z"
+    }
+  },
+  {
+    "model": "category.category",
+    "pk": 1,
+    "fields": {
+      "category_name": "Shirts",
+      "slug": "shirts",
+      "description": "The demo shirts category",
+      "cat_image": "photos/categories/shirts.jpg"
+    }
+  },
+  {
+    "model": "category.category",
+    "pk": 2,
+    "fields": {
+      "category_name": "t-Shirt",
+      "slug": "t-shirt",
+      "description": "The test description for t-Shirt category",
+      "cat_image": "photos/categories/tshirts.jpg"
+    }
+  },
+  {
+    "model": "category.category",
+    "pk": 3,
+    "fields": {
+      "category_name": "Jackets",
+      "slug": "jackets",
+      "description": "The jacket description goes here.",
+      "cat_image": "photos/categories/jackets.jpg"
+    }
+  },
+  {
+    "model": "category.category",
+    "pk": 4,
+    "fields": {
+      "category_name": "Jeans",
+      "slug": "jeans",
+      "description": "The jeans description",
+      "cat_image": "photos/categories/jeans.jpg"
+    }
+  },
+  {
+    "model": "category.category",
+    "pk": 5,
+    "fields": {
+      "category_name": "Shoes",
+      "slug": "shoes",
+      "description": "Nice shoes",
+      "cat_image": ""
+    }
+  },
+  {
+    "model": "accounts.account",
+    "pk": 1,
+    "fields": {
+      "password": "pbkdf2_sha256$720000$UGYo9IS5klspyAtZ7TiNoI$ej7yMY5E6kaHgWR/IAm1Sx1gmdERWAtPJbqLxugkRY0=",
+      "first_name": "Vladimir",
+      "last_name": "Yesipov",
+      "username": "vladimir",
+      "email": "vladimyr.yes@gmail.com",
+      "phone_number": "0123456789",
+      "date_joined": "2024-06-11T14:09:15.661Z",
+      "last_login": "2024-07-18T13:49:35.314Z",
+      "is_admin": true,
+      "is_staff": true,
+      "is_active": true,
+      "is_superadmin": true
+    }
+  },
+  {
+    "model": "accounts.account",
+    "pk": 10,
+    "fields": {
+      "password": "pbkdf2_sha256$720000$WdkQ9bat2pqdlVupTgoTzP$BkC4Ge/ZPG5GSuq4xX+GqVSxk9y/+SW///gqJy4O0AI=",
+      "first_name": "Vladimir",
+      "last_name": "Yesipov",
+      "username": "vladimir.yesipov@aisus.co.uk",
+      "email": "vladimir.yesipov@aisus.co.uk",
+      "phone_number": "0123456789",
+      "date_joined": "2024-06-28T11:34:54.516Z",
+      "last_login": "2024-07-12T09:45:44.151Z",
+      "is_admin": false,
+      "is_staff": false,
+      "is_active": true,
+      "is_superadmin": false
+    }
+  },
+  {
+    "model": "accounts.account",
+    "pk": 11,
+    "fields": {
+      "password": "pbkdf2_sha256$720000$W9y4e1sfjHXqJ301CcR91N$38vV00QIl3dBfkkWI82HbrBOrDKMCTrjj5sTv85slbU=",
+      "first_name": "Vlad",
+      "last_name": "Doe",
+      "username": "vladimiryesipov23@gmail.com",
+      "email": "vladimiryesipov23@gmail.com",
+      "phone_number": "1234567891",
+      "date_joined": "2024-07-12T13:43:05.226Z",
+      "last_login": "2024-07-18T08:17:12.328Z",
+      "is_admin": false,
+      "is_staff": false,
+      "is_active": true,
+      "is_superadmin": false
+    }
+  },
+  {
+    "model": "accounts.userprofile",
+    "pk": 1,
+    "fields": {
+      "user": 1,
+      "address_line_1": "Vashi Lane 09",
+      "address_line_2": "Khrustaleva Street",
+      "profile_picture": "profile_pictures/Pngtreeuser_profile_avatar_13369988_NBAWQWF.png",
+      "city": "Aberdeen",
+      "state": "Peterculter",
+      "country": "India"
+    }
+  },
+  {
+    "model": "accounts.userprofile",
+    "pk": 2,
+    "fields": {
+      "user": 11,
+      "address_line_1": "",
+      "address_line_2": "",
+      "profile_picture": "default/default-user.png",
+      "city": "",
+      "state": "",
+      "country": ""
+    }
+  },
+  {
+    "model": "store.product",
+    "pk": 2,
+    "fields": {
+      "product_name": "RXN Blue shirt",
+      "slug": "blue-shirt",
+      "description": "Le Lorem Ipsum est simplement du faux texte employ� dans la composition et la mise en page avant impression. \r\nLe Lorem Ipsum est le faux texte standard de l'imprimerie depuis les ann�es 1500",
+      "price": 9,
+      "images": "photos/products/Blue-Shirt.jpg",
+      "stock": 93,
+      "is_available": true,
+      "category": 1,
+      "created_date": "2024-06-12T14:32:46.302Z",
+      "modified_date": "2024-07-10T14:09:18.859Z"
+    }
+  },
+  {
+    "model": "store.product",
+    "pk": 3,
+    "fields": {
+      "product_name": "Great Tshirt",
+      "slug": "great-tshirt",
+      "description": "Le Lorem Ipsum est simplement du faux texte employ� dans la composition et la mise en page avant impression.",
+      "price": 14,
+      "images": "photos/products/Great-Tshirt.jpg",
+      "stock": 0,
+      "is_available": true,
+      "category": 2,
+      "created_date": "2024-06-12T14:33:55.211Z",
+      "modified_date": "2024-07-03T13:35:31.128Z"
+    }
+  },
+  {
+    "model": "store.product",
+    "pk": 4,
+    "fields": {
+      "product_name": "Jordan True Right Basketball shoe",
+      "slug": "jordan-true-right-basketball-shoe",
+      "description": "Le Lorem Ipsum est simplement du faux texte employ� dans la composition et la mise en page avant impression. Le Lorem Ipsum est le faux texte standard de l'imprimerie depuis les ann�es 1500, quand un imprimeur anonyme assembla ensemble des morceaux",
+      "price": 24,
+      "images": "photos/products/jordan-true-flight-basketball-shoes.jpg",
+      "stock": 1,
+      "is_available": true,
+      "category": 5,
+      "created_date": "2024-06-12T14:35:28.723Z",
+      "modified_date": "2024-07-03T13:35:17.201Z"
+    }
+  },
+  {
+    "model": "store.product",
+    "pk": 5,
+    "fields": {
+      "product_name": "Mavi jeans",
+      "slug": "mavi-jeans",
+      "description": "Le Lorem Ipsum est simplement du faux texte employ� dans la composition et la mise en page avant impression. Le Lorem Ipsum est le faux texte standard",
+      "price": 14,
+      "images": "photos/products/Mavi_jeans.jpg",
+      "stock": 100,
+      "is_available": true,
+      "category": 4,
+      "created_date": "2024-06-12T14:36:57.668Z",
+      "modified_date": "2024-07-03T13:28:34.254Z"
+    }
+  },
+  {
+    "model": "store.product",
+    "pk": 6,
+    "fields": {
+      "product_name": "Puma Ferrari Shoes",
+      "slug": "puma-ferrari-shoes",
+      "description": "Le Lorem Ipsum est simplement du faux texte employ� dans la composition et la mise en page avant impression.",
+      "price": 29,
+      "images": "photos/products/Puma-Ferrari-Shoes.jpg",
+      "stock": 50,
+      "is_available": true,
+      "category": 5,
+      "created_date": "2024-06-12T14:38:20.069Z",
+      "modified_date": "2024-07-03T13:28:12.778Z"
+    }
+  },
+  {
+    "model": "store.product",
+    "pk": 7,
+    "fields": {
+      "product_name": "US Polo Assn Jacket",
+      "slug": "us-polo-assn-jacket",
+      "description": "Le Lorem Ipsum est simplement du faux texte employ� dans la composition et la mise en page avant impression. Le Lorem Ipsum est le faux texte standard de l'imprimerie",
+      "price": 24,
+      "images": "photos/products/US-Polo-Assn_Jacket.jpg",
+      "stock": 50,
+      "is_available": true,
+      "category": 3,
+      "created_date": "2024-06-12T14:39:55.507Z",
+      "modified_date": "2024-07-03T13:27:30.049Z"
+    }
+  },
+  {
+    "model": "store.product",
+    "pk": 8,
+    "fields": {
+      "product_name": "Wrangler Shirts",
+      "slug": "wrangler-shirts",
+      "description": "Le Lorem Ipsum est simplement du faux texte employ� dans la composition et la mise en page avant impression. Le Lorem Ipsum est le faux",
+      "price": 7,
+      "images": "photos/products/Wrangler-Shirt.jpg",
+      "stock": 94,
+      "is_available": true,
+      "category": 1,
+      "created_date": "2024-06-12T14:41:12.705Z",
+      "modified_date": "2024-07-10T14:09:18.890Z"
+    }
+  },
+  {
+    "model": "store.product",
+    "pk": 9,
+    "fields": {
+      "product_name": "ATX-jeans",
+      "slug": "atx-jeans",
+      "description": "Jeans",
+      "price": 12,
+      "images": "photos/products/ATX-Jeans_DVwOY9s.jpg",
+      "stock": 100,
+      "is_available": true,
+      "category": 4,
+      "created_date": "2024-07-18T10:09:25.757Z",
+      "modified_date": "2024-07-18T10:09:25.757Z"
+    }
+  },
+  {
+    "model": "store.variation",
+    "pk": 9,
+    "fields": {
+      "product": 2,
+      "variation_category": "color",
+      "variation_value": "Blue",
+      "is_active": true,
+      "created_date": "2024-07-02T09:35:21.924Z"
+    }
+  },
+  {
+    "model": "store.variation",
+    "pk": 10,
+    "fields": {
+      "product": 2,
+      "variation_category": "size",
+      "variation_value": "Small",
+      "is_active": true,
+      "created_date": "2024-07-02T09:35:39.715Z"
+    }
+  },
+  {
+    "model": "store.variation",
+    "pk": 11,
+    "fields": {
+      "product": 2,
+      "variation_category": "size",
+      "variation_value": "Medium",
+      "is_active": true,
+      "created_date": "2024-07-02T09:35:57.218Z"
+    }
+  },
+  {
+    "model": "store.variation",
+    "pk": 12,
+    "fields": {
+      "product": 2,
+      "variation_category": "size",
+      "variation_value": "Large",
+      "is_active": true,
+      "created_date": "2024-07-02T09:36:11.516Z"
+    }
+  },
+  {
+    "model": "store.variation",
+    "pk": 13,
+    "fields": {
+      "product": 2,
+      "variation_category": "size",
+      "variation_value": "Extra Large",
+      "is_active": true,
+      "created_date": "2024-07-02T09:36:37.410Z"
+    }
+  },
+  {
+    "model": "store.variation",
+    "pk": 14,
+    "fields": {
+      "product": 8,
+      "variation_category": "size",
+      "variation_value": "Small",
+      "is_active": true,
+      "created_date": "2024-07-10T11:59:49.060Z"
+    }
+  },
+  {
+    "model": "store.variation",
+    "pk": 15,
+    "fields": {
+      "product": 8,
+      "variation_category": "size",
+      "variation_value": "Medium",
+      "is_active": true,
+      "created_date": "2024-07-10T12:00:02.494Z"
+    }
+  },
+  {
+    "model": "store.variation",
+    "pk": 16,
+    "fields": {
+      "product": 8,
+      "variation_category": "size",
+      "variation_value": "Large",
+      "is_active": true,
+      "created_date": "2024-07-10T12:00:14.855Z"
+    }
+  },
+  {
+    "model": "store.variation",
+    "pk": 17,
+    "fields": {
+      "product": 8,
+      "variation_category": "size",
+      "variation_value": "Extra Large",
+      "is_active": true,
+      "created_date": "2024-07-10T12:00:24.875Z"
+    }
+  },
+  {
+    "model": "store.variation",
+    "pk": 18,
+    "fields": {
+      "product": 8,
+      "variation_category": "color",
+      "variation_value": "Blue",
+      "is_active": true,
+      "created_date": "2024-07-10T12:00:40.905Z"
+    }
+  },
+  {
+    "model": "store.variation",
+    "pk": 19,
+    "fields": {
+      "product": 8,
+      "variation_category": "color",
+      "variation_value": "Red",
+      "is_active": true,
+      "created_date": "2024-07-10T12:00:55.479Z"
+    }
+  },
+  {
+    "model": "store.variation",
+    "pk": 20,
+    "fields": {
+      "product": 8,
+      "variation_category": "color",
+      "variation_value": "Yellow",
+      "is_active": true,
+      "created_date": "2024-07-10T12:01:14.019Z"
+    }
+  },
+  {
+    "model": "store.reviewrating",
+    "pk": 3,
+    "fields": {
+      "product": 2,
+      "user": 1,
+      "subject": "Test",
+      "review": "Very Blue shirt",
+      "rating": 5.0,
+      "ip": "127.0.0.1",
+      "status": true,
+      "created_at": "2024-07-18T11:07:52.523Z",
+      "updated_at": "2024-07-18T11:07:52.523Z"
+    }
+  },
+  {
+    "model": "store.productgallery",
+    "pk": 3,
+    "fields": { "product": 9, "image": "store/products/image1.jpg" }
+  },
+  {
+    "model": "store.productgallery",
+    "pk": 4,
+    "fields": { "product": 9, "image": "store/products/image2.jpg" }
+  },
+  {
+    "model": "store.productgallery",
+    "pk": 5,
+    "fields": { "product": 9, "image": "store/products/image13.jpg" }
+  },
+  {
+    "model": "carts.cart",
+    "pk": 15,
+    "fields": {
+      "cart_id": "pjxpt5dy6yve16s7cbzy23yzemn3k27k",
+      "date_added": "2024-07-01"
+    }
+  },
+  {
+    "model": "carts.cart",
+    "pk": 16,
+    "fields": {
+      "cart_id": "64xurr3w9zxlrtswbdse2iqsnbl38dne",
+      "date_added": "2024-07-01"
+    }
+  },
+  {
+    "model": "carts.cart",
+    "pk": 17,
+    "fields": {
+      "cart_id": "set5dz1hda3xbgawsg7p512okeozwckg",
+      "date_added": "2024-07-01"
+    }
+  },
+  {
+    "model": "carts.cart",
+    "pk": 18,
+    "fields": {
+      "cart_id": "7utpvnxprgjwbppjw7niasb1netxi2yt",
+      "date_added": "2024-07-01"
+    }
+  },
+  {
+    "model": "carts.cartitem",
+    "pk": 66,
+    "fields": {
+      "user": 11,
+      "product": 2,
+      "cart": null,
+      "quantity": 1,
+      "is_active": true,
+      "variations": [9, 10]
+    }
+  },
+  {
+    "model": "orders.payment",
+    "pk": 1,
+    "fields": {
+      "user": 1,
+      "payment_id": "1T58897684614433U",
+      "payment_method": "PayPal",
+      "amount_paid": "513.47",
+      "status": "COMPLETED",
+      "created_at": "2024-07-03T13:21:06.279Z"
+    }
+  },
+  {
+    "model": "orders.payment",
+    "pk": 2,
+    "fields": {
+      "user": 1,
+      "payment_id": "7PE127068G0147916",
+      "payment_method": "PayPal",
+      "amount_paid": "35.25",
+      "status": "COMPLETED",
+      "created_at": "2024-07-03T13:51:12.747Z"
+    }
+  },
+  {
+    "model": "orders.payment",
+    "pk": 3,
+    "fields": {
+      "user": 1,
+      "payment_id": "08K05665LY666030J",
+      "payment_method": "PayPal",
+      "amount_paid": "24.67",
+      "status": "COMPLETED",
+      "created_at": "2024-07-03T14:05:13.725Z"
+    }
+  },
+  {
+    "model": "orders.payment",
+    "pk": 4,
+    "fields": {
+      "user": 1,
+      "payment_id": "0NY72336MR770630F",
+      "payment_method": "PayPal",
+      "amount_paid": "10.57",
+      "status": "COMPLETED",
+      "created_at": "2024-07-03T14:18:17.055Z"
+    }
+  },
+  {
+    "model": "orders.payment",
+    "pk": 5,
+    "fields": {
+      "user": 1,
+      "payment_id": "00W68333JJ775452C",
+      "payment_method": "PayPal",
+      "amount_paid": "10.57",
+      "status": "COMPLETED",
+      "created_at": "2024-07-03T14:31:02.159Z"
+    }
+  },
+  {
+    "model": "orders.payment",
+    "pk": 6,
+    "fields": {
+      "user": 1,
+      "payment_id": "5JS3095421822672G",
+      "payment_method": "PayPal",
+      "amount_paid": "10.57",
+      "status": "COMPLETED",
+      "created_at": "2024-07-03T14:34:08.113Z"
+    }
+  },
+  {
+    "model": "orders.payment",
+    "pk": 7,
+    "fields": {
+      "user": 1,
+      "payment_id": "5W189761F6034664Y",
+      "payment_method": "PayPal",
+      "amount_paid": "10.57",
+      "status": "COMPLETED",
+      "created_at": "2024-07-03T14:43:02.946Z"
+    }
+  },
+  {
+    "model": "orders.payment",
+    "pk": 8,
+    "fields": {
+      "user": 1,
+      "payment_id": "38E8325427787245M",
+      "payment_method": "PayPal",
+      "amount_paid": "10.57",
+      "status": "COMPLETED",
+      "created_at": "2024-07-03T15:09:44.759Z"
+    }
+  },
+  {
+    "model": "orders.payment",
+    "pk": 9,
+    "fields": {
+      "user": 1,
+      "payment_id": "5YF83801D12719532",
+      "payment_method": "PayPal",
+      "amount_paid": "10.57",
+      "status": "COMPLETED",
+      "created_at": "2024-07-03T15:13:45.608Z"
+    }
+  },
+  {
+    "model": "orders.payment",
+    "pk": 10,
+    "fields": {
+      "user": 1,
+      "payment_id": "5P115368KD810052A",
+      "payment_method": "PayPal",
+      "amount_paid": "10.57",
+      "status": "COMPLETED",
+      "created_at": "2024-07-10T10:22:25.397Z"
+    }
+  },
+  {
+    "model": "orders.payment",
+    "pk": 11,
+    "fields": {
+      "user": 10,
+      "payment_id": "6NT52998917570543",
+      "payment_method": "PayPal",
+      "amount_paid": "14.1",
+      "status": "COMPLETED",
+      "created_at": "2024-07-10T10:32:40.643Z"
+    }
+  },
+  {
+    "model": "orders.payment",
+    "pk": 12,
+    "fields": {
+      "user": 10,
+      "payment_id": "1LV79335W20669411",
+      "payment_method": "PayPal",
+      "amount_paid": "8.23",
+      "status": "COMPLETED",
+      "created_at": "2024-07-10T12:03:28.425Z"
+    }
+  },
+  {
+    "model": "orders.payment",
+    "pk": 13,
+    "fields": {
+      "user": 10,
+      "payment_id": "7MX52277C9052662R",
+      "payment_method": "PayPal",
+      "amount_paid": "16.45",
+      "status": "COMPLETED",
+      "created_at": "2024-07-10T13:10:20.341Z"
+    }
+  },
+  {
+    "model": "orders.payment",
+    "pk": 14,
+    "fields": {
+      "user": 10,
+      "payment_id": "8HW19803TF054371V",
+      "payment_method": "PayPal",
+      "amount_paid": "8.23",
+      "status": "COMPLETED",
+      "created_at": "2024-07-10T13:16:56.475Z"
+    }
+  },
+  {
+    "model": "orders.payment",
+    "pk": 15,
+    "fields": {
+      "user": 10,
+      "payment_id": "02U20157UG844763P",
+      "payment_method": "PayPal",
+      "amount_paid": "55.22",
+      "status": "COMPLETED",
+      "created_at": "2024-07-10T14:09:18.430Z"
+    }
+  },
+  {
+    "model": "orders.order",
+    "pk": 37,
+    "fields": {
+      "user": 1,
+      "payment": 1,
+      "order_number": "2024070337",
+      "first_name": "Vladimir",
+      "last_name": "Yesipov",
+      "email": "vladimir.yesipov@aisus.co.uk",
+      "phone": "0123456789",
+      "address_line_1": "Vashi Lane 09",
+      "address_line_2": "Khrustaleva Street",
+      "city": "Navi Mumbai",
+      "state": "Peterculter",
+      "country": "India",
+      "post_code": "in23 1tr",
+      "order_note": "note lsfjl",
+      "order_total": 513.47,
+      "tax": 76.47,
+      "status": "New",
+      "ip": "127.0.0.1",
+      "is_ordered": true,
+      "created_at": "2024-07-03T13:19:58.657Z",
+      "updated_at": "2024-07-03T13:21:06.289Z"
+    }
+  },
+  {
+    "model": "orders.order",
+    "pk": 38,
+    "fields": {
+      "user": 1,
+      "payment": null,
+      "order_number": "2024070338",
+      "first_name": "John",
+      "last_name": "Doe",
+      "email": "vladimir.yesipov@aisus.co.uk",
+      "phone": "0123456789",
+      "address_line_1": "Vashi Lane 09",
+      "address_line_2": "Khrustaleva Street",
+      "city": "Navi Mumbai",
+      "state": "Peterculter",
+      "country": "India",
+      "post_code": "in23 1tr",
+      "order_note": "MMMMM",
+      "order_total": 35.25,
+      "tax": 5.25,
+      "status": "New",
+      "ip": "127.0.0.1",
+      "is_ordered": false,
+      "created_at": "2024-07-03T13:49:06.163Z",
+      "updated_at": "2024-07-03T13:49:06.173Z"
+    }
+  },
+  {
+    "model": "orders.order",
+    "pk": 39,
+    "fields": {
+      "user": 1,
+      "payment": 2,
+      "order_number": "2024070339",
+      "first_name": "John",
+      "last_name": "Doe",
+      "email": "vladimir.yesipov@aisus.co.uk",
+      "phone": "0123456789",
+      "address_line_1": "Vashi Lane 09",
+      "address_line_2": "Khrustaleva Street",
+      "city": "Navi Mumbai",
+      "state": "Peterculter",
+      "country": "India",
+      "post_code": "in23 1tr",
+      "order_note": "MMMMM",
+      "order_total": 35.25,
+      "tax": 5.25,
+      "status": "New",
+      "ip": "127.0.0.1",
+      "is_ordered": true,
+      "created_at": "2024-07-03T13:49:58.286Z",
+      "updated_at": "2024-07-03T13:51:12.758Z"
+    }
+  },
+  {
+    "model": "orders.order",
+    "pk": 40,
+    "fields": {
+      "user": 1,
+      "payment": 3,
+      "order_number": "2024070340",
+      "first_name": "John",
+      "last_name": "Doe",
+      "email": "vladimir.yesipov@aisus.co.uk",
+      "phone": "0123456789",
+      "address_line_1": "Vashi Lane 09",
+      "address_line_2": "Khrustaleva Street",
+      "city": "Navi Mumbai",
+      "state": "Peterculter",
+      "country": "India",
+      "post_code": "in23 1tr",
+      "order_note": "OpenAI fixed - fdsdf",
+      "order_total": 24.67,
+      "tax": 3.67,
+      "status": "New",
+      "ip": "127.0.0.1",
+      "is_ordered": true,
+      "created_at": "2024-07-03T14:04:37.856Z",
+      "updated_at": "2024-07-03T14:05:13.733Z"
+    }
+  },
+  {
+    "model": "orders.order",
+    "pk": 41,
+    "fields": {
+      "user": 1,
+      "payment": 4,
+      "order_number": "2024070341",
+      "first_name": "Vladimir",
+      "last_name": "Yesipov",
+      "email": "vladimir.yesipov@aisus.co.uk",
+      "phone": "0123456789",
+      "address_line_1": "Vashi Lane 09",
+      "address_line_2": "Khrustaleva Street",
+      "city": "Navi Mumbai",
+      "state": "Peterculter",
+      "country": "India",
+      "post_code": "in23 1tr",
+      "order_note": "fgad",
+      "order_total": 10.57,
+      "tax": 1.57,
+      "status": "New",
+      "ip": "127.0.0.1",
+      "is_ordered": true,
+      "created_at": "2024-07-03T14:17:51.548Z",
+      "updated_at": "2024-07-03T14:18:17.065Z"
+    }
+  },
+  {
+    "model": "orders.order",
+    "pk": 42,
+    "fields": {
+      "user": 1,
+      "payment": 5,
+      "order_number": "2024070342",
+      "first_name": "Vladimir",
+      "last_name": "Yesipov",
+      "email": "vladimir.yesipov@aisus.co.uk",
+      "phone": "0123456789",
+      "address_line_1": "Vashi Lane 09",
+      "address_line_2": "Khrustaleva Street",
+      "city": "Navi Mumbai",
+      "state": "Peterculter",
+      "country": "India",
+      "post_code": "in23 1tr",
+      "order_note": "gadfgd",
+      "order_total": 10.57,
+      "tax": 1.57,
+      "status": "New",
+      "ip": "127.0.0.1",
+      "is_ordered": true,
+      "created_at": "2024-07-03T14:29:50.322Z",
+      "updated_at": "2024-07-03T14:31:02.170Z"
+    }
+  },
+  {
+    "model": "orders.order",
+    "pk": 43,
+    "fields": {
+      "user": 1,
+      "payment": 6,
+      "order_number": "2024070343",
+      "first_name": "Vladimir",
+      "last_name": "Yesipov",
+      "email": "vladimir.yesipov@aisus.co.uk",
+      "phone": "0123456789",
+      "address_line_1": "Vashi Lane 09",
+      "address_line_2": "Khrustaleva Street",
+      "city": "Navi Mumbai",
+      "state": "India",
+      "country": "India",
+      "post_code": "in23 1tr",
+      "order_note": "gfhd",
+      "order_total": 10.57,
+      "tax": 1.57,
+      "status": "New",
+      "ip": "127.0.0.1",
+      "is_ordered": true,
+      "created_at": "2024-07-03T14:33:35.413Z",
+      "updated_at": "2024-07-03T14:34:08.122Z"
+    }
+  },
+  {
+    "model": "orders.order",
+    "pk": 44,
+    "fields": {
+      "user": 1,
+      "payment": 7,
+      "order_number": "2024070344",
+      "first_name": "John",
+      "last_name": "Doe",
+      "email": "joh.doe@gmail.com",
+      "phone": "0123456789",
+      "address_line_1": "Vashi Lane 09",
+      "address_line_2": "Khrustaleva Street",
+      "city": "Navi Mumbai",
+      "state": "Peterculter",
+      "country": "India",
+      "post_code": "in23 1tr",
+      "order_note": "fgh",
+      "order_total": 10.57,
+      "tax": 1.57,
+      "status": "New",
+      "ip": "127.0.0.1",
+      "is_ordered": true,
+      "created_at": "2024-07-03T14:42:44.946Z",
+      "updated_at": "2024-07-03T14:43:02.956Z"
+    }
+  },
+  {
+    "model": "orders.order",
+    "pk": 45,
+    "fields": {
+      "user": 1,
+      "payment": null,
+      "order_number": "2024070345",
+      "first_name": "Vladimir",
+      "last_name": "Doe",
+      "email": "joh.doe@gmail.com",
+      "phone": "0123456789",
+      "address_line_1": "Vashi Lane 09",
+      "address_line_2": "Khrustaleva Street",
+      "city": "Navi Mumbai",
+      "state": "India",
+      "country": "India",
+      "post_code": "in23 1tr",
+      "order_note": "ds",
+      "order_total": 10.57,
+      "tax": 1.57,
+      "status": "New",
+      "ip": "127.0.0.1",
+      "is_ordered": false,
+      "created_at": "2024-07-03T14:56:47.138Z",
+      "updated_at": "2024-07-03T14:56:47.149Z"
+    }
+  },
+  {
+    "model": "orders.order",
+    "pk": 46,
+    "fields": {
+      "user": 1,
+      "payment": null,
+      "order_number": "2024070346",
+      "first_name": "Vladimir",
+      "last_name": "Doe",
+      "email": "joh.doe@gmail.com",
+      "phone": "0123456789",
+      "address_line_1": "Vashi Lane 09",
+      "address_line_2": "Khrustaleva Street",
+      "city": "Navi Mumbai",
+      "state": "India",
+      "country": "India",
+      "post_code": "in23 1tr",
+      "order_note": "ds",
+      "order_total": 10.57,
+      "tax": 1.57,
+      "status": "New",
+      "ip": "127.0.0.1",
+      "is_ordered": false,
+      "created_at": "2024-07-03T15:04:23.181Z",
+      "updated_at": "2024-07-03T15:04:23.190Z"
+    }
+  },
+  {
+    "model": "orders.order",
+    "pk": 47,
+    "fields": {
+      "user": 1,
+      "payment": 8,
+      "order_number": "2024070347",
+      "first_name": "Vladimir",
+      "last_name": "Doe",
+      "email": "joh.doe@gmail.com",
+      "phone": "0123456789",
+      "address_line_1": "Vashi Lane 09",
+      "address_line_2": "Khrustaleva Street",
+      "city": "Navi Mumbai",
+      "state": "India",
+      "country": "India",
+      "post_code": "in23 1tr",
+      "order_note": "ds",
+      "order_total": 10.57,
+      "tax": 1.57,
+      "status": "New",
+      "ip": "127.0.0.1",
+      "is_ordered": true,
+      "created_at": "2024-07-03T15:09:16.820Z",
+      "updated_at": "2024-07-03T15:09:44.768Z"
+    }
+  },
+  {
+    "model": "orders.order",
+    "pk": 48,
+    "fields": {
+      "user": 1,
+      "payment": 9,
+      "order_number": "2024070348",
+      "first_name": "Vladimir",
+      "last_name": "Yesipov",
+      "email": "vladimir.yesipov@aisus.co.uk",
+      "phone": "0123456789",
+      "address_line_1": "Vashi Lane 09",
+      "address_line_2": "",
+      "city": "Navi Mumbai",
+      "state": "Peterculter",
+      "country": "India",
+      "post_code": "in23 1tr",
+      "order_note": "fdsf",
+      "order_total": 10.57,
+      "tax": 1.57,
+      "status": "New",
+      "ip": "127.0.0.1",
+      "is_ordered": true,
+      "created_at": "2024-07-03T15:13:29.951Z",
+      "updated_at": "2024-07-03T15:13:45.617Z"
+    }
+  },
+  {
+    "model": "orders.order",
+    "pk": 49,
+    "fields": {
+      "user": 1,
+      "payment": 10,
+      "order_number": "2024071049",
+      "first_name": "John",
+      "last_name": "Doe",
+      "email": "vladimir.yesipov@aisus.co.uk",
+      "phone": "0123456789",
+      "address_line_1": "Vashi Lane 09",
+      "address_line_2": "Khrustaleva Street",
+      "city": "Navi Mumbai",
+      "state": "Peterculter",
+      "country": "India",
+      "post_code": "in23 1tr",
+      "order_note": "",
+      "order_total": 10.57,
+      "tax": 1.57,
+      "status": "New",
+      "ip": "127.0.0.1",
+      "is_ordered": true,
+      "created_at": "2024-07-10T10:18:17.146Z",
+      "updated_at": "2024-07-10T10:22:27.982Z"
+    }
+  },
+  {
+    "model": "orders.order",
+    "pk": 50,
+    "fields": {
+      "user": 10,
+      "payment": 11,
+      "order_number": "2024071050",
+      "first_name": "Vladimir",
+      "last_name": "Doe",
+      "email": "vladimir.yesipov@aisus.co.uk",
+      "phone": "0123456789",
+      "address_line_1": "Vashi Lane 09",
+      "address_line_2": "Khrustaleva Street",
+      "city": "Navi Mumbai",
+      "state": "Peterculter",
+      "country": "India",
+      "post_code": "in23 1tr",
+      "order_note": "",
+      "order_total": 14.1,
+      "tax": 2.1,
+      "status": "New",
+      "ip": "127.0.0.1",
+      "is_ordered": true,
+      "created_at": "2024-07-10T10:32:24.351Z",
+      "updated_at": "2024-07-10T10:32:40.718Z"
+    }
+  },
+  {
+    "model": "orders.order",
+    "pk": 51,
+    "fields": {
+      "user": 10,
+      "payment": 12,
+      "order_number": "2024071051",
+      "first_name": "Vladimir",
+      "last_name": "Yesipov",
+      "email": "vladimir.yesipov@aisus.co.uk",
+      "phone": "0123456789",
+      "address_line_1": "Vashi Lane 09",
+      "address_line_2": "Khrustaleva Street",
+      "city": "Navi Mumbai",
+      "state": "Peterculter",
+      "country": "India",
+      "post_code": "in23 1tr",
+      "order_note": "adass",
+      "order_total": 8.23,
+      "tax": 1.23,
+      "status": "New",
+      "ip": "127.0.0.1",
+      "is_ordered": true,
+      "created_at": "2024-07-10T12:02:48.424Z",
+      "updated_at": "2024-07-10T12:03:28.431Z"
+    }
+  },
+  {
+    "model": "orders.order",
+    "pk": 52,
+    "fields": {
+      "user": 10,
+      "payment": null,
+      "order_number": "2024071052",
+      "first_name": "Vladimir",
+      "last_name": "Yesipov",
+      "email": "vladimir.yesipov@aisus.co.uk",
+      "phone": "0123456789",
+      "address_line_1": "Vashi Lane 09",
+      "address_line_2": "",
+      "city": "Navi Mumbai",
+      "state": "India",
+      "country": "India",
+      "post_code": "in23 1tr",
+      "order_note": "",
+      "order_total": 8.23,
+      "tax": 1.23,
+      "status": "New",
+      "ip": "127.0.0.1",
+      "is_ordered": false,
+      "created_at": "2024-07-10T13:01:06.624Z",
+      "updated_at": "2024-07-10T13:01:06.632Z"
+    }
+  },
+  {
+    "model": "orders.order",
+    "pk": 53,
+    "fields": {
+      "user": 10,
+      "payment": null,
+      "order_number": "2024071053",
+      "first_name": "Vladimir",
+      "last_name": "Yesipov",
+      "email": "vladimir.yesipov@aisus.co.uk",
+      "phone": "0123456789",
+      "address_line_1": "Vashi Lane 09",
+      "address_line_2": "",
+      "city": "Navi Mumbai",
+      "state": "Peterculter",
+      "country": "India",
+      "post_code": "in23 1tr",
+      "order_note": "",
+      "order_total": 16.45,
+      "tax": 2.45,
+      "status": "New",
+      "ip": "127.0.0.1",
+      "is_ordered": false,
+      "created_at": "2024-07-10T13:05:20.328Z",
+      "updated_at": "2024-07-10T13:05:20.391Z"
+    }
+  },
+  {
+    "model": "orders.order",
+    "pk": 54,
+    "fields": {
+      "user": 10,
+      "payment": null,
+      "order_number": "2024071054",
+      "first_name": "Vladimir",
+      "last_name": "Yesipov",
+      "email": "vladimir.yesipov@aisus.co.uk",
+      "phone": "0123456789",
+      "address_line_1": "Vashi Lane 09",
+      "address_line_2": "",
+      "city": "Navi Mumbai",
+      "state": "Peterculter",
+      "country": "India",
+      "post_code": "in23 1tr",
+      "order_note": "",
+      "order_total": 16.45,
+      "tax": 2.45,
+      "status": "New",
+      "ip": "127.0.0.1",
+      "is_ordered": false,
+      "created_at": "2024-07-10T13:08:19.021Z",
+      "updated_at": "2024-07-10T13:08:19.077Z"
+    }
+  },
+  {
+    "model": "orders.order",
+    "pk": 55,
+    "fields": {
+      "user": 10,
+      "payment": null,
+      "order_number": "2024071055",
+      "first_name": "Vladimir",
+      "last_name": "Yesipov",
+      "email": "vladimir.yesipov@aisus.co.uk",
+      "phone": "0123456789",
+      "address_line_1": "Vashi Lane 09",
+      "address_line_2": "",
+      "city": "Navi Mumbai",
+      "state": "Peterculter",
+      "country": "India",
+      "post_code": "in23 1tr",
+      "order_note": "",
+      "order_total": 16.45,
+      "tax": 2.45,
+      "status": "New",
+      "ip": "127.0.0.1",
+      "is_ordered": false,
+      "created_at": "2024-07-10T13:08:29.492Z",
+      "updated_at": "2024-07-10T13:08:29.500Z"
+    }
+  },
+  {
+    "model": "orders.order",
+    "pk": 56,
+    "fields": {
+      "user": 10,
+      "payment": 13,
+      "order_number": "2024071056",
+      "first_name": "Vladimir",
+      "last_name": "Yesipov",
+      "email": "vladimir.yesipov@aisus.co.uk",
+      "phone": "0123456789",
+      "address_line_1": "Vashi Lane 09",
+      "address_line_2": "",
+      "city": "Navi Mumbai",
+      "state": "Peterculter",
+      "country": "India",
+      "post_code": "in23 1tr",
+      "order_note": "",
+      "order_total": 16.45,
+      "tax": 2.45,
+      "status": "New",
+      "ip": "127.0.0.1",
+      "is_ordered": true,
+      "created_at": "2024-07-10T13:09:20.554Z",
+      "updated_at": "2024-07-10T13:10:20.347Z"
+    }
+  },
+  {
+    "model": "orders.order",
+    "pk": 57,
+    "fields": {
+      "user": 10,
+      "payment": 14,
+      "order_number": "2024071057",
+      "first_name": "Vladimir",
+      "last_name": "Doe",
+      "email": "vladimir.yesipov@aisus.co.uk",
+      "phone": "0123456789",
+      "address_line_1": "Vashi Lane 09",
+      "address_line_2": "",
+      "city": "Navi Mumbai",
+      "state": "Peterculter",
+      "country": "India",
+      "post_code": "in23 1tr",
+      "order_note": "fgh",
+      "order_total": 8.23,
+      "tax": 1.23,
+      "status": "New",
+      "ip": "127.0.0.1",
+      "is_ordered": true,
+      "created_at": "2024-07-10T13:16:29.105Z",
+      "updated_at": "2024-07-10T13:16:56.481Z"
+    }
+  },
+  {
+    "model": "orders.order",
+    "pk": 58,
+    "fields": {
+      "user": 10,
+      "payment": 15,
+      "order_number": "2024071058",
+      "first_name": "Vladimir",
+      "last_name": "Doe",
+      "email": "vladimir.yesipov@aisus.co.uk",
+      "phone": "0123456789",
+      "address_line_1": "Vashi Lane 09",
+      "address_line_2": "",
+      "city": "Aberdeen",
+      "state": "Peterculter",
+      "country": "India",
+      "post_code": "in23 1tr",
+      "order_note": "",
+      "order_total": 55.22,
+      "tax": 8.22,
+      "status": "New",
+      "ip": "127.0.0.1",
+      "is_ordered": true,
+      "created_at": "2024-07-10T14:08:50.016Z",
+      "updated_at": "2024-07-10T14:09:18.437Z"
+    }
+  },
+  {
+    "model": "orders.order",
+    "pk": 59,
+    "fields": {
+      "user": 10,
+      "payment": null,
+      "order_number": "2024071059",
+      "first_name": "Vladimir",
+      "last_name": "Doe",
+      "email": "vladimir.yesipov@aisus.co.uk",
+      "phone": "0123456789",
+      "address_line_1": "Vashi Lane 09",
+      "address_line_2": "",
+      "city": "Aberdeen",
+      "state": "Peterculter",
+      "country": "India",
+      "post_code": "in23 1tr",
+      "order_note": "",
+      "order_total": 10.57,
+      "tax": 1.57,
+      "status": "New",
+      "ip": "127.0.0.1",
+      "is_ordered": false,
+      "created_at": "2024-07-10T14:41:46.394Z",
+      "updated_at": "2024-07-10T14:41:46.401Z"
+    }
+  },
+  {
+    "model": "orders.orderproduct",
+    "pk": 2,
+    "fields": {
+      "order": 37,
+      "payment": 1,
+      "user": 1,
+      "product": 2,
+      "quantity": 1,
+      "product_price": 39.0,
+      "ordered": true,
+      "created_at": "2024-07-03T13:21:06.711Z",
+      "updated_at": "2024-07-03T13:21:06.734Z",
+      "variations": [9, 11]
+    }
+  },
+  {
+    "model": "orders.orderproduct",
+    "pk": 4,
+    "fields": {
+      "order": 39,
+      "payment": 2,
+      "user": 1,
+      "product": 2,
+      "quantity": 2,
+      "product_price": 9.0,
+      "ordered": true,
+      "created_at": "2024-07-03T13:51:13.190Z",
+      "updated_at": "2024-07-03T13:51:13.214Z",
+      "variations": [9, 11]
+    }
+  },
+  {
+    "model": "orders.orderproduct",
+    "pk": 6,
+    "fields": {
+      "order": 40,
+      "payment": 3,
+      "user": 1,
+      "product": 2,
+      "quantity": 1,
+      "product_price": 9.0,
+      "ordered": true,
+      "created_at": "2024-07-03T14:05:13.787Z",
+      "updated_at": "2024-07-03T14:05:13.810Z",
+      "variations": [9, 12]
+    }
+  },
+  {
+    "model": "orders.orderproduct",
+    "pk": 7,
+    "fields": {
+      "order": 41,
+      "payment": 4,
+      "user": 1,
+      "product": 2,
+      "quantity": 1,
+      "product_price": 9.0,
+      "ordered": true,
+      "created_at": "2024-07-03T14:18:17.079Z",
+      "updated_at": "2024-07-03T14:18:17.459Z",
+      "variations": [9, 12]
+    }
+  },
+  {
+    "model": "orders.orderproduct",
+    "pk": 8,
+    "fields": {
+      "order": 42,
+      "payment": 5,
+      "user": 1,
+      "product": 2,
+      "quantity": 1,
+      "product_price": 9.0,
+      "ordered": true,
+      "created_at": "2024-07-03T14:31:02.184Z",
+      "updated_at": "2024-07-03T14:31:02.565Z",
+      "variations": [9, 10]
+    }
+  },
+  {
+    "model": "orders.orderproduct",
+    "pk": 9,
+    "fields": {
+      "order": 43,
+      "payment": 6,
+      "user": 1,
+      "product": 2,
+      "quantity": 1,
+      "product_price": 9.0,
+      "ordered": true,
+      "created_at": "2024-07-03T14:34:08.134Z",
+      "updated_at": "2024-07-03T14:34:08.156Z",
+      "variations": [9, 11]
+    }
+  },
+  {
+    "model": "orders.orderproduct",
+    "pk": 10,
+    "fields": {
+      "order": 44,
+      "payment": 7,
+      "user": 1,
+      "product": 2,
+      "quantity": 1,
+      "product_price": 9.0,
+      "ordered": true,
+      "created_at": "2024-07-03T14:43:02.966Z",
+      "updated_at": "2024-07-03T14:43:02.987Z",
+      "variations": [9, 11]
+    }
+  },
+  {
+    "model": "orders.orderproduct",
+    "pk": 11,
+    "fields": {
+      "order": 47,
+      "payment": 8,
+      "user": 1,
+      "product": 2,
+      "quantity": 1,
+      "product_price": 9.0,
+      "ordered": true,
+      "created_at": "2024-07-03T15:09:44.781Z",
+      "updated_at": "2024-07-03T15:09:45.170Z",
+      "variations": [9, 11]
+    }
+  },
+  {
+    "model": "orders.orderproduct",
+    "pk": 12,
+    "fields": {
+      "order": 48,
+      "payment": 9,
+      "user": 1,
+      "product": 2,
+      "quantity": 1,
+      "product_price": 9.0,
+      "ordered": true,
+      "created_at": "2024-07-03T15:13:45.627Z",
+      "updated_at": "2024-07-03T15:13:45.647Z",
+      "variations": [9, 12]
+    }
+  },
+  {
+    "model": "orders.orderproduct",
+    "pk": 13,
+    "fields": {
+      "order": 49,
+      "payment": 10,
+      "user": 1,
+      "product": 2,
+      "quantity": 1,
+      "product_price": 9.0,
+      "ordered": true,
+      "created_at": "2024-07-10T10:22:27.990Z",
+      "updated_at": "2024-07-10T10:22:28.005Z",
+      "variations": [9, 12]
+    }
+  },
+  {
+    "model": "orders.orderproduct",
+    "pk": 15,
+    "fields": {
+      "order": 51,
+      "payment": 12,
+      "user": 10,
+      "product": 8,
+      "quantity": 1,
+      "product_price": 7.0,
+      "ordered": true,
+      "created_at": "2024-07-10T12:03:28.439Z",
+      "updated_at": "2024-07-10T12:03:28.826Z",
+      "variations": [16, 18]
+    }
+  },
+  {
+    "model": "orders.orderproduct",
+    "pk": 16,
+    "fields": {
+      "order": 56,
+      "payment": 13,
+      "user": 10,
+      "product": 8,
+      "quantity": 1,
+      "product_price": 7.0,
+      "ordered": true,
+      "created_at": "2024-07-10T13:10:20.356Z",
+      "updated_at": "2024-07-10T13:10:20.373Z",
+      "variations": [17, 19]
+    }
+  },
+  {
+    "model": "orders.orderproduct",
+    "pk": 17,
+    "fields": {
+      "order": 56,
+      "payment": 13,
+      "user": 10,
+      "product": 8,
+      "quantity": 1,
+      "product_price": 7.0,
+      "ordered": true,
+      "created_at": "2024-07-10T13:10:20.388Z",
+      "updated_at": "2024-07-10T13:10:20.403Z",
+      "variations": [17, 20]
+    }
+  },
+  {
+    "model": "orders.orderproduct",
+    "pk": 18,
+    "fields": {
+      "order": 57,
+      "payment": 14,
+      "user": 10,
+      "product": 8,
+      "quantity": 1,
+      "product_price": 7.0,
+      "ordered": true,
+      "created_at": "2024-07-10T13:16:56.489Z",
+      "updated_at": "2024-07-10T13:16:56.512Z",
+      "variations": [16, 18]
+    }
+  },
+  {
+    "model": "orders.orderproduct",
+    "pk": 20,
+    "fields": {
+      "order": 58,
+      "payment": 15,
+      "user": 10,
+      "product": 2,
+      "quantity": 1,
+      "product_price": 9.0,
+      "ordered": true,
+      "created_at": "2024-07-10T14:09:18.475Z",
+      "updated_at": "2024-07-10T14:09:18.852Z",
+      "variations": [9, 12]
+    }
+  },
+  {
+    "model": "orders.orderproduct",
+    "pk": 21,
+    "fields": {
+      "order": 58,
+      "payment": 15,
+      "user": 10,
+      "product": 8,
+      "quantity": 2,
+      "product_price": 7.0,
+      "ordered": true,
+      "created_at": "2024-07-10T14:09:18.870Z",
+      "updated_at": "2024-07-10T14:09:18.883Z",
+      "variations": [16, 18]
+    }
+  }
+]
