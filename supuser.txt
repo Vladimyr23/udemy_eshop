@@ -1,6 +1,1 @@
-(venv) C:\Users\Vladimir-adm\VScodeProjects\CORPSHOP>python manage.py createsuperuser
-Username (leave blank to use 'vladimir-adm'):       
-Email address: vladimyr.yes@gmail.com
-Password:vLad024@django
-Password (again):
-Superuser created successfully.
+
